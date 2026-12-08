@@ -10,6 +10,7 @@
                 <p class="text-xs text-gray-500 font-semibold tracking-wide mt-1">Add one or more parts, then request a quote for everything at once.</p>
             </div>
 
+            
             @if ($items->isEmpty())
                 <div class="bg-white border border-gray-200 rounded-2xl shadow-2xs px-6 py-12 text-center">
                     <p class="text-sm font-bold text-nav-text">Your cart is empty.</p>
