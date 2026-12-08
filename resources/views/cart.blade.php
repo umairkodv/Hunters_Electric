@@ -31,6 +31,7 @@
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-gray-100">
+                            
                             @foreach ($items as $item)
                                 @php $product = $item['product']; @endphp
                                 <tr class="hover:bg-[#f8fafc]/60 transition-colors">
